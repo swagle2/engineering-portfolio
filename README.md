@@ -37,4 +37,4 @@ These are proposed checks, not claims that they are implemented.
 
 I prioritize measurable acceptance criteria, test evidence, and explicit limitations over broad claims. The project links are the reviewable artifacts; this repository is an index of case studies, not a source-code mirror.
 
-[Back to GitHub profile](https://github.com/swagle2)
+[Personal website](https://samman-wagle-portfolio.sammanwagle222.chatgpt.site) · [Visual portfolio](https://samman-wagle-portfolio.sammanwagle222.chatgpt.site/portfolio.html) · [Back to GitHub profile](https://github.com/swagle2)
